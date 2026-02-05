@@ -1,0 +1,10 @@
+^C:\USERS\MEGA PC\ONEDRIVE\LOOKBACKPROJECT\BUILD\CMAKEFILES\8F60ADB1172A07EBA30927F74F43541F\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/MEGA PC/OneDrive/LookbackProject" "-BC:/Users/MEGA PC/OneDrive/LookbackProject/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/MEGA PC/OneDrive/LookbackProject/build/LookbackProject.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

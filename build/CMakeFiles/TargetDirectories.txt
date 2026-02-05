@@ -1,0 +1,6 @@
+C:/Users/MEGA PC/OneDrive/LookbackProject/build/CMakeFiles/lookback_lib.dir
+C:/Users/MEGA PC/OneDrive/LookbackProject/build/CMakeFiles/main_exec.dir
+C:/Users/MEGA PC/OneDrive/LookbackProject/build/CMakeFiles/test_basic.dir
+C:/Users/MEGA PC/OneDrive/LookbackProject/build/CMakeFiles/lookback_dll.dir
+C:/Users/MEGA PC/OneDrive/LookbackProject/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/MEGA PC/OneDrive/LookbackProject/build/CMakeFiles/ZERO_CHECK.dir
